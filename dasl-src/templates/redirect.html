@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+{% if page %}{% set target = page.extra.target %}{% else %}{% set target = section.extra.target %}{% endif %}
+<meta http-equiv="refresh" content="0; url={{ target }}">
+<link rel="canonical" href="{{ target }}">
+<title>Redirecting...</title>
+</head>
+<body>
+<p><a href="{{ target }}">Click here</a> if you're not redirected.</p>
+</body>
+</html>

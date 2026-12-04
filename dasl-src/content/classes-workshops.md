@@ -1,8 +1,9 @@
 +++
 title = "Class Catalog"
-template = "classes-workshops.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/classes-workshops/"
 sidebar_sections = ["top_card","contact_us", "need_help"]
 
 subtitle = "Learn to code, access the cluster, work better with your colleagues, or tell stories with plots and spreadsheets"

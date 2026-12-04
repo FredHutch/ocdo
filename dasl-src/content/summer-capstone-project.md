@@ -1,8 +1,9 @@
 +++
 title = "Summer Capstone Project"
-template = "learning.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/summer-capstone-project/"
 sidebar_sections = ["contact_us", "need_help"]
 
 main_subtitle = """Get 1:1 mentorship on your Data Science project in Summer 2027!"""

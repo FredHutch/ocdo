@@ -2,13 +2,14 @@
 # Any variable name that ends with _md means that you can write markdown
 # within that string, and it will be rendered appropriately.
 
-template = "index.html"
+template = "redirect.html"
 
 ###############
 ## Main Body ##
 ###############
 
 [extra]
+target = "https://tda-training.fredhutch.org"
 sidebar_sections = ["top_card", "need_help"]
 
 hero_title = "Welcome to the Data Science Lab"

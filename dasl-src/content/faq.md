@@ -1,8 +1,9 @@
 +++
 title="Frequently Asked Questions"
-template="learning.html"
+template="redirect.html"
 
 [extra]
+target="https://tda-training.fredhutch.org/faq/"
 main_subtitle="Have a burning question for the Data Science Lab? Look below."
 sidebar_sections = ["contact_us", "need_help"]
 

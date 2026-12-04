@@ -1,8 +1,9 @@
 +++
 title = "Class Schedule"
-template = "class-schedule.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/courses/"
 sidebar_sections = ["top_card", "contact_us", "need_help"]
 
 subtitle = """Schedule by Quarter"""

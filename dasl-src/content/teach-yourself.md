@@ -1,8 +1,9 @@
 +++
 title = "Teach yourself with online materials"
-template = "teach-yourself.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/teach-yourself/"
 sidebar_sections = ["contact_us", "research_scientists", "need_help"]
 
 subtitle = """Use class and workshop materials on your own, or resources designed for you to teach yourself."""

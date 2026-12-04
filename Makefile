@@ -2,7 +2,7 @@
 
 dasl-build:
 	cd dasl-src && \
-	zola build --force --base-url "http://localhost:5678/dasl/" --output-dir ../dasl && \
+	mise exec -- zola build --force --base-url "http://localhost:5678/dasl/" --output-dir ../dasl && \
 	cd ..
 
 run: dasl-build
@@ -10,5 +10,5 @@ run: dasl-build
 
 dasl-build-prod:
 	cd dasl-src && \
-	zola build --force --output-dir ../dasl && \
+	mise exec -- zola build --force --output-dir ../dasl && \
 	cd ..

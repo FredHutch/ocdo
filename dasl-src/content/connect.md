@@ -1,8 +1,9 @@
 +++
 title = "Mailing List"
-template = "connect.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/connect/"
 sidebar_sections = ["contact_us", "need_help"]
 
 main_title = """Sign up for our newsletter to hear about events, classes and more"""

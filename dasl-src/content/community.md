@@ -1,8 +1,9 @@
 +++
 title = "Community"
-template = "learning.html"
+template = "redirect.html"
 
 [extra]
+target = "https://tda-training.fredhutch.org/community/"
 sidebar_sections = ["contact_us", "need_help"]
 
 main_title = """Work or learn with a group of peers in a casual setting"""
@@ -34,13 +35,12 @@ At the Data Science Lab, we are strong believers in the power of social learning
 
 All DaSL Community events adhere to the [DaSL Community Participation Guidelines](@/participation-guidelines.md). This is to ensure a safe space for all.
 
-
 ## Data Science Hangouts
 
 More information soon.
 
 ## Datathons
 
-A Datathon is a day in which folks get together to explore a dataset together, practice what we have learned in data science creatively, and share it with each other! Past Datathons have looked at spatial data, health survey data, and climate data. 
+A Datathon is a day in which folks get together to explore a dataset together, practice what we have learned in data science creatively, and share it with each other! Past Datathons have looked at spatial data, health survey data, and climate data.
 
 They usually are at the end of the quarter. Lunch will be provided!
